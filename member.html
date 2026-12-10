@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#01A3DB">
+<title>成員介紹｜BOYNEXTDOOR 記憶資料庫</title>
+
+<style>
+:root {
+  --blue:#01A3DB;
+  --dark:#08799F;
+  --light:#EAF9FE;
+  --bg:#F5FCFF;
+  --text:#263640;
+  --muted:#82939C;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC",
+  "Microsoft JhengHei",sans-serif;
+}
+header {
+  background:white;
+  border-bottom:1px solid #E5F3F8;
+}
+.header-inner {
+  max-width:1000px;
+  margin:auto;
+  padding:17px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo {
+  color:var(--blue);
+  font-size:19px;
+  font-weight:900;
+  text-decoration:none;
+}
+.back {
+  color:var(--dark);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:700;
+}
+.hero {
+  background:linear-gradient(135deg,#01A3DB,#62CBEA);
+  color:white;
+  text-align:center;
+  padding:55px 20px;
+}
+.hero small {
+  letter-spacing:3px;
+  font-size:11px;
+}
+.hero h1 {
+  font-size:32px;
+  margin:13px 0 7px;
+}
+.hero p {
+  margin:0;
+  font-size:13px;
+  opacity:.9;
+}
+main {
+  max-width:900px;
+  margin:35px auto 70px;
+  padding:0 18px;
+}
+.profile {
+  background:white;
+  border:1px solid #E4F1F6;
+  border-radius:22px;
+  overflow:hidden;
+}
+.profile-top {
+  text-align:center;
+  padding:35px 20px 25px;
+  background:linear-gradient(180deg,#EAF9FE,white);
+}
+.avatar {
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  background:#DDF5FC;
+  display:grid;
+  place-items:center;
+  margin:auto;
+  font-size:48px;
+  color:var(--blue);
+  overflow:hidden;
+}
+.avatar img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.name-ko {
+  color:var(--dark);
+  font-size:13px;
+  margin-top:20px;
+}
+.name-main {
+  font-size:30px;
+  font-weight:900;
+  margin:7px 0;
+}
+.name-en {
+  color:var(--muted);
+  font-size:13px;
+  letter-spacing:2px;
+}
+.nickname {
+  display:inline-block;
+  background:var(--light);
+  color:var(--dark);
+  border-radius:20px;
+  padding:7px 15px;
+  margin-top:15px;
+  font-size:12px;
+}
+.info {
+  padding:25px;
+}
+.info-title {
+  font-size:17px;
+  font-weight:800;
+  margin-bottom:16px;
+}
+.info-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+.info-item {
+  background:#F5FCFF;
+  border-radius:13px;
+  padding:16px;
+}
+.info-item span {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+  margin-bottom:7px;
+}
+.info-item strong {
+  font-size:15px;
+  font-weight:700;
+}
+.description {
+  border-top:1px solid #EAF1F4;
+  padding:25px;
+  line-height:1.9;
+}
+.description h3 {
+  font-size:17px;
+  margin:0 0 12px;
+}
+.description p {
+  font-size:14px;
+  color:#647781;
+  white-space:pre-wrap;
+  margin:0;
+}
+.tmi {
+  margin-top:20px;
+  background:var(--light);
+  border-radius:15px;
+  padding:18px;
+}
+.tmi h3 {
+  color:var(--dark);
+  margin:0 0 9px;
+  font-size:15px;
+}
+.tmi p {
+  color:#526873;
+  font-size:13px;
+}
+.empty {
+  text-align:center;
+  padding:50px 20px;
+  color:var(--muted);
+  line-height:2;
+}
+.member-nav {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:9px;
+  margin-top:25px;
+}
+.member-nav button {
+  border:1px solid #DCEBF1;
+  background:white;
+  color:var(--dark);
+  border-radius:20px;
+  padding:10px 15px;
+  cursor:pointer;
+}
+.member-nav button.active {
+  background:var(--blue);
+  color:white;
+  border-color:var(--blue);
+}
+footer {
+  text-align:center;
+  padding:25px;
+  color:var(--muted);
+  font-size:12px;
+  background:#EAF8FD;
+}
+@media(max-width:550px) {
+  .info-grid { grid-template-columns:1fr 1fr; }
+  .name-main { font-size:26px; }
+  .info { padding:19px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html">BOYNEXTDOOR</a>
+    <a class="back" href="index.html#members">← 返回成員列表</a>
+  </div>
+</header>
+
+<div class="hero">
+  <small>MEET THE MEMBERS</small>
+  <h1>MEMBER PROFILE</h1>
+  <p>Get to know BOYNEXTDOOR.</p>
+</div>
+
+<main>
+  <div id="profileArea">
+    <div class="empty">正在載入成員資料……</div>
+  </div>
+  <div class="member-nav" id="memberNav"></div>
+</main>
+
+<footer>
+  BOYNEXTDOOR 記憶資料庫<br>
+  Unofficial Fan-made Database
+</footer>
+
+<script>
+let members = [];
+
+function esc(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]);
+}
+
+function getMemberKey(member) {
+  return member.id || member.nameEn ||
+    member.nameKo || member.nameZh || member.name || "";
+}
+
+function getCurrentMember() {
+  const params = new URLSearchParams(location.search);
+  const id = params.get("id");
+
+  if (!id) return members[0];
+
+  return members.find(m =>
+    String(getMemberKey(m)) === id ||
+    [m.nameZh,m.nameEn,m.nameKo,m.name].some(
+      name => name && String(name) === id
+    )
+  ) || members[0];
+}
+
+function renderProfile(member) {
+  const area = document.getElementById("profileArea");
+
+  if (!member) {
+    area.innerHTML = `
+      <div class="profile">
+        <div class="empty">
+          目前還沒有成員資料。<br>
+          請先到管理後台新增成員。
+          <br><br>
+          <a href="admin.html">前往管理後台</a>
+        </div>
+      </div>`;
+    return;
+  }
+
+  const chineseName = member.nameZh || member.name || "未設定";
+  const koreanName = member.nameKo || "";
+  const englishName = member.nameEn || "";
+  const nickname = member.nickname || "";
+  const emoji = member.emoji || "💙";
+
+  area.innerHTML = `
+    <article class="profile">
+      <div class="profile-top">
+        <div class="avatar">${esc(emoji)}</div>
+        <div class="name-ko">${esc(koreanName)}</div>
+        <div class="name-main">${esc(chineseName)}</div>
+        <div class="name-en">${esc(englishName)}</div>
+        ${nickname ? `<div class="nickname">${esc(nickname)}</div>` : ""}
+      </div>
+
+      <div class="info">
+        <div class="info-title">✦ 基本資料</div>
+        <div class="info-grid">
+          <div class="info-item">
+            <span>韓文姓名</span>
+            <strong>${esc(koreanName || "未設定")}</strong>
+          </div>
+          <div class="info-item">
+            <span>英文姓名</span>
+            <strong>${esc(englishName || "未設定")}</strong>
+          </div>
+          <div class="info-item">
+            <span>生日</span>
+            <strong>${esc(member.birth || "未設定")}</strong>
+          </div>
+          <div class="info-item">
+            <span>身高</span>
+            <strong>${esc(member.height || "未設定")}</strong>
+          </div>
+          <div class="info-item">
+            <span>代表表情符號</span>
+            <strong>${esc(emoji)}</strong>
+          </div>
+          <div class="info-item">
+            <span>暱稱</span>
+            <strong>${esc(nickname || "未設定")}</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="description">
+        <h3>✦ 成員簡介</h3>
+        <p>${esc(member.introduction || "尚未新增成員簡介。")}</p>
+
+        <div class="tmi">
+          <h3>✦ TMI</h3>
+          <p>${esc(member.tmi || "尚未新增 TMI。")}</p>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+function renderNavigation(current) {
+  const nav = document.getElementById("memberNav");
+
+  nav.innerHTML = members.map(m => {
+    const id = getMemberKey(m);
+    const active = current && getMemberKey(current) === id;
+
+    return `
+      <button
+        class="${active ? "active" : ""}"
+        onclick="location.href='member.html?id=${encodeURIComponent(id)}'">
+        ${esc(m.nameEn || m.nameZh || m.name || "成員")}
+      </button>
+    `;
+  }).join("");
+}
+
+async function loadMembers() {
+  try {
+    const response = await fetch("/api/site-data", {
+      cache:"no-store"
+    });
+
+    if (!response.ok) throw new Error("資料讀取失敗");
+
+    const result = await response.json();
+    members = result.data?.members || [];
+
+    const current = getCurrentMember();
+    renderProfile(current);
+    renderNavigation(current);
+
+    if (current) {
+      document.title =
+        (current.nameEn || current.nameZh || "成員") +
+        "｜BOYNEXTDOOR 記憶資料庫";
+    }
+
+  } catch (error) {
+    document.getElementById("profileArea").innerHTML =
+      '<div class="empty">無法連接資料庫，請稍後重新整理。</div>';
+  }
+}
+
+loadMembers();
+</script>
+
+</body>
+</html>
